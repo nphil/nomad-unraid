@@ -1,5 +1,5 @@
 #!/bin/bash
-# Final cleanup (run under the lock) - ONLY after the final verification passed and Main/nphil approved (they did, conditional on it).
+# Final cleanup (run under the lock) - ONLY after the final verification passed and Main/Nphil approved (they did, conditional on it).
 #   flock /tmp/agents-heavy.lock timeout 1200 bash /mnt/nvme/appdata/cody/home/tmp/nomadindex/repair/10_cleanup.sh
 # Deletes copies of NOMAD's vector DB that are no longer needed: the old array store CONTENTS (the 'qdrant' directories themselves stay:
 # they are the mount-point entries of the container's /data/qdrant bind), my v1 NVMe dataset, the pre-validation snapshot, scratch dirs.
